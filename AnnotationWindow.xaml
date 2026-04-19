@@ -9,8 +9,8 @@
                    StrokeCollected="AnnotationInkCanvas_StrokeCollected"/>
 
         <!-- 悬浮球整体（可拖动） -->
-        <Border x:Name="FloatingBallContainer" HorizontalAlignment="Left" VerticalAlignment="Bottom"
-                Margin="20,0,0,20" Panel.ZIndex="1000" Cursor="Hand"
+        <Border x:Name="FloatingBallContainer" HorizontalAlignment="Left" VerticalAlignment="Top"
+                Margin="100,100,0,0" Panel.ZIndex="1000" Cursor="Hand"
                 MouseLeftButtonDown="Ball_MouseLeftButtonDown"
                 MouseMove="Ball_MouseMove"
                 MouseLeftButtonUp="Ball_MouseLeftButtonUp">
