@@ -1,0 +1,10 @@
+﻿<Window x:Class="KunWhiteboard.InkWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="绘制层" WindowStyle="None" AllowsTransparency="True" 
+        Topmost="True" ShowInTaskbar="False" WindowState="Maximized"
+        Background="#01000000">
+    <Grid>
+        <InkCanvas x:Name="MainInkCanvas" Background="Transparent" />
+    </Grid>
+</Window>

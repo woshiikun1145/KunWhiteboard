@@ -1,0 +1,5 @@
+C:\Users\HP\Desktop\KWB\KunWhiteboard\publish\KunWhiteboard.exe
+C:\Users\HP\Desktop\KWB\KunWhiteboard\publish\KunWhiteboard.dll
+C:\Users\HP\Desktop\KWB\KunWhiteboard\publish\KunWhiteboard.deps.json
+C:\Users\HP\Desktop\KWB\KunWhiteboard\publish\KunWhiteboard.runtimeconfig.json
+C:\Users\HP\Desktop\KWB\KunWhiteboard\publish\KunWhiteboard.pdb
